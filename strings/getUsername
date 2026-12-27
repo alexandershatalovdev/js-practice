@@ -1,0 +1,6 @@
+function getUsername(email) {
+  const atIndex = email.indexOf('@');
+  return email.slice(0, atIndex);
+}
+console.log(getUsername('anna@gmail.com')); 
+console.log(getUsername('alexander@yahoo.com')); 
