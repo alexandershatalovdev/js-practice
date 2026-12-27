@@ -1,0 +1,4 @@
+function getDomain(email) {
+  const atIndex = email.indexOf("@");
+  return email.slice(atIndex + 1);
+}
