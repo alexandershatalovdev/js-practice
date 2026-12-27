@@ -1,0 +1,4 @@
+function formatName(name) {
+  return name.trim().toUpperCase();
+}
+console.log(formatName(" anna "));
