@@ -1,0 +1,17 @@
+function getCoupeNumber(seat) {
+   if (!Number.isInteger(seat) || seat < 0) {
+      return 'Ошибка. Проверьте правильность введенного номера места';
+   }
+   if (seat === 0 || seat > 36) {
+      return 'Таких мест в вагоне не существует';
+   }
+   return Math.ceil(seat / 4);
+}
+
+console.log(getCoupeNumber(33));
+console.log(getCoupeNumber(7)); 
+console.log(getCoupeNumber(300));
+console.log(getCoupeNumber(0)); 
+console.log(getCoupeNumber(7.7)); 
+console.log(getCoupeNumber(-10)); 
+console.log(getCoupeNumber("Hello")); 
