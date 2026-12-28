@@ -1,0 +1,14 @@
+function calculateVolumeAndArea(edge) {
+  if (!Number.isInteger(edge) || edge < 0) {
+    return 'При вычислении произошла ошибка';
+  }
+  const volume = edge * edge * edge;
+  const area = 6 * edge * edge;
+  return `Объем куба: ${volume}, площадь всей поверхности: ${area}`;
+}
+
+console.log(calculateVolumeAndArea(5));
+console.log(calculateVolumeAndArea(15));
+console.log(calculateVolumeAndArea(15.5));
+console.log(calculateVolumeAndArea('15'));
+console.log(calculateVolumeAndArea(-15));
