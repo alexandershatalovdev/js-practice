@@ -1,0 +1,23 @@
+function getTimeFromMinutes(clock) {
+  if (!Number.isInteger(clock) || clock < 0) {
+    return 'Ошибка, проверьте данные';
+  }
+   const hours = Math.floor(clock / 60);
+   const minutes = clock % 60; //Остаток от деления
+   
+   let hoursWord;
+   if (hours === 1) {
+      hoursWord = 'час';
+   } else if (hours >= 2 && hours <= 4) {
+      hoursWord = 'часа';
+   } else {
+      hoursWord = 'часов';
+   }
+   return `Это ${hours} ${hoursWord} и ${minutes} минут`;
+}
+console.log(getTimeFromMinutes(150)); // Это 2 часа и 30 минут
+console.log(getTimeFromMinutes(50)); // Это 0 часов и 50 минут
+console.log(getTimeFromMinutes(0)); // Это 0 часов и 0 минут
+console.log(getTimeFromMinutes(-150)); // Ошибка, проверьте данные
+console.log(getTimeFromMinutes(60)); // Это 1 час и 0 минут
+console.log(getTimeFromMinutes(200)); 
