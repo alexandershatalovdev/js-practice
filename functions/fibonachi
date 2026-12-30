@@ -1,0 +1,24 @@
+function fib(num) {
+   if (!Number.isInteger(num) || num <= 0) {
+      return '';
+   }
+   let a = 0;
+   let b = 1;
+   let result = '';
+   for (let i = 0; i < num; i++) {
+      result += a;
+
+      if (i < num - 1) {
+         result += ' ';
+      }
+      const next = a + b;
+      a = b;
+      b = next;
+   }
+   return result;
+}
+console.log(fib(4));   // 0 1 1 2
+console.log(fib(7));    // 0 1 1 2 3 5 8
+console.log(fib('7'));  // (пустая строка)
+console.log(fib(1));    // 0
+console.log(fib(0));    // (пустая строка)
